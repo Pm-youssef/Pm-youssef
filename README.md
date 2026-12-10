@@ -49,7 +49,13 @@ Apps: [tourist](https://play.google.com/store/apps/details?id=guide.me.user) · 
 
   <p><img src="images/crm-lead-mobile.jpg" width="200" alt="One lead on a phone: next follow-up, call history, and call, WhatsApp and log-call buttons"></p>
 
-I'm studying Computer Science and graduate in June 2027. Two of my course projects are public: a [compiler for a small typed language](https://github.com/Pm-youssef/compiler) and a [medical search engine](https://github.com/Pm-youssef/medical-search).
+I'm studying Computer Science and graduate in June 2027. My graduation project is [Sidora](https://github.com/Pm-youssef/sidora), a plant-care app in Arabic and English. **It isn't finished yet:** the Flutter app runs on sample data until the other teams' backend and AI are connected. It works out what each plant needs today from its species, pot, place, season and the weather.
+
+<p>
+  <img src="https://github.com/Pm-youssef/sidora/raw/main/app/test/goldens/garden_few.png" width="200" alt="Sidora in Arabic: today's plant-care tasks and four plant cards">
+</p>
+
+Two of my course projects are public: a [compiler for a small typed language](https://github.com/Pm-youssef/compiler) and a [medical search engine](https://github.com/Pm-youssef/medical-search).
 
 ### Working with me
 
