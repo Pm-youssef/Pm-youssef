@@ -14,6 +14,8 @@ My main project is [GuideMe](https://guideme-eg.com). Tourists use it to book li
 
 A tourist books a guide for now or for a later date. They can watch the guide on the map as they come, and they pay by card through Stripe or in cash. The tourist app works in 12 languages, Arabic included, and has a mode for deaf travellers. Twenty-five hotels and hostels refer their guests through a partner code. The code is private, so the [case study](https://github.com/Pm-youssef/guideme-case-study) shows the screens and how it's built.
 
+The [website](https://guideme-eg.com) is a guide directory, not a brochure. It reads a public API I added to the backend, so every approved guide shows up on their own: 199 guides in 14 cities as of December 2026. Visitors filter by city and language, switch to a map of Egypt, and open each guide's profile and posts.
+
 Apps: [tourist](https://play.google.com/store/apps/details?id=guide.me.user) · [guide](https://play.google.com/store/apps/details?id=guide.me.tour)
 
 ### Other work
@@ -22,8 +24,14 @@ Apps: [tourist](https://play.google.com/store/apps/details?id=guide.me.user) · 
 - [Aura](https://aura-gym-eg.web.app): a gym web app where members earn ranks and rewards.
 - [Mavex](https://github.com/Pm-youssef/my-mavex): an online clothing store with Paymob checkout, built in Next.js. It's a portfolio piece and has never gone live.
 
+### Client work
+
+- **Sales CRM for a real-estate company** (Laravel 13, Filament 5, Arabic right-to-left). In progress; a test version has run since November 2026. New leads from Meta ads and the website go to a salesperson automatically and move on to a colleague if nobody calls in time. Calls are logged in two taps with an optional voice note. There's a pipeline board, follow-up reminders, an owner dashboard and reports per salesperson and per campaign. It has about 350 automated tests. The code belongs to the client, so it isn't public.
+
 I'm studying Computer Science and graduate in June 2027. Two of my course projects are public: a [compiler for a small typed language](https://github.com/Pm-youssef/compiler) and a [medical search engine](https://github.com/Pm-youssef/medical-search).
 
 ### Working with me
 
 If you need a mobile app with a backend, payments, maps or chat, email me at support@guideme-eg.com. Every change I make goes into a dated changelog with a test, so you can always see what changed and when.
+
+<sub>Last updated December 2026.</sub>
