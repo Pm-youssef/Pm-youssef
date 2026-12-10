@@ -4,13 +4,10 @@ I build Flutter apps for Android and iOS, plus the Laravel or Firebase backend t
 
 ### GuideMe
 
+<a href="https://guideme-eg.com"><img src="images/guideme-hero.jpg" width="100%" alt="GuideMe: the tourist app in English and the guide app in Arabic on a tilted wall of store screens, with 199 checked guides, 14 cities, 12 languages and 2 apps"></a>
+
 My main project is [GuideMe](https://guideme-eg.com). Tourists use it to book licensed local guides in Egypt. It has two apps, one for tourists and one for guides, both on Google Play and the App Store. A Laravel API and admin dashboard sit behind them. I write the code and handle the store releases. I work with AI coding tools, which is how one person keeps all of it moving.
 
-<p>
-  <img src="https://github.com/Pm-youssef/guideme-case-study/raw/main/images/tourist-01.png" width="180" alt="GuideMe tourist app: Book Now or Schedule Trip">
-  <img src="https://github.com/Pm-youssef/guideme-case-study/raw/main/images/tourist-02.png" width="180" alt="GuideMe tourist app: guide cards with match score, price and language">
-  <img src="https://github.com/Pm-youssef/guideme-case-study/raw/main/images/guide-01.png" width="180" alt="GuideMe guide app in Arabic: a new trip request">
-</p>
 
 A tourist books a guide for now or for a later date. They can watch the guide on the map as they come, and they pay by card through Stripe or in cash. The tourist app works in 12 languages, Arabic included, and has a mode for deaf travellers. Twenty-five hotels and hostels refer their guests through a partner code. The code is private, so the [case study](https://github.com/Pm-youssef/guideme-case-study) shows the screens and how it's built.
 
