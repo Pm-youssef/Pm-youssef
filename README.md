@@ -4,7 +4,7 @@ I build Flutter apps for Android and iOS, plus the Laravel or Firebase backend t
 
 ### GuideMe
 
-<a href="https://guideme-eg.com"><img src="images/guideme-hero.jpg" width="100%" alt="GuideMe: the tourist app in English and the guide app in Arabic on a tilted wall of store screens, with 199 checked guides, 14 cities, 12 languages and 2 apps"></a>
+<a href="https://guideme-eg.com"><img src="images/guideme-hero.webp" width="100%" alt="GuideMe: a moving wall of store screens from the tourist app in English and the guide app in Arabic, with 199 checked guides, 14 cities, 12 languages and 2 apps"></a>
 
 My main project is [GuideMe](https://guideme-eg.com). Tourists use it to book licensed local guides in Egypt. It has two apps, one for tourists and one for guides, both on Google Play and the App Store. A Laravel API and admin dashboard sit behind them. I write the code and handle the store releases. I work with AI coding tools, which is how one person keeps all of it moving.
 
@@ -13,7 +13,9 @@ A tourist books a guide for now or for a later date. They can watch the guide on
 
 The [website](https://guideme-eg.com) is a guide directory, not a brochure. It reads a public API I added to the backend, so every approved guide shows up on their own: 199 guides in 14 cities as of December 2026. Visitors filter by city and language, see places worth visiting in each city, and open each guide's page. "Plan your day" on that page collects the day, time, group size and meeting point, then sends the request on WhatsApp.
 
-<a href="https://guideme-eg.com/?city=aswan"><img src="images/site-showcase.jpg" width="100%" alt="guideme-eg.com: the guide directory filtered to Aswan in a desktop browser, a guide's own page on a phone, and the Plan your day form on a phone"></a>
+Recorded on the live site: Aswan, one guide's page, then "Plan your day" filling in the WhatsApp message.
+
+<a href="https://guideme-eg.com/?city=aswan"><img src="images/site-flow.webp" width="100%" alt="Screen recording on a phone: picking Aswan on guideme-eg.com, opening Kareem's page, and choosing day, time, hours and people in Plan your day, which builds the WhatsApp message"></a>
 
 Apps: [tourist](https://play.google.com/store/apps/details?id=guide.me.user) · [guide](https://play.google.com/store/apps/details?id=guide.me.tour)
 
