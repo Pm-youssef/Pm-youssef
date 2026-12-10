@@ -52,7 +52,7 @@ Apps: [tourist](https://play.google.com/store/apps/details?id=guide.me.user) · 
 I'm studying Computer Science and graduate in June 2027. My graduation project is [Sidora](https://github.com/Pm-youssef/sidora), a plant-care app in Arabic and English. **It isn't finished yet:** the Flutter app runs on sample data until the other teams' backend and AI are connected. It works out what each plant needs today from its species, pot, place, season and the weather.
 
 <p>
-  <img src="https://github.com/Pm-youssef/sidora/raw/main/app/test/goldens/garden_few.png" width="200" alt="Sidora in Arabic: today's plant-care tasks and four plant cards">
+  <a href="https://github.com/Pm-youssef/sidora"><img src="https://github.com/Pm-youssef/sidora/raw/main/docs/media/banner.jpg" width="100%" alt="Sidora: phone screens showing the scan page, today's watering task and a tomato's growth stage"></a>
 </p>
 
 Two of my course projects are public: a [compiler for a small typed language](https://github.com/Pm-youssef/compiler) and a [medical search engine](https://github.com/Pm-youssef/medical-search).
